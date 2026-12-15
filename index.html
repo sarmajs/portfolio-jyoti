@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jyoti Sharma | UI/UX Designer</title>
+<meta name="description" content="Portfolio of Jyoti Sharma, a bachelor's student passionate about UI/UX design and creativity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-accents" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Jyoti<span>.</span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks"><i class="fa-solid fa-bars"></i></button>
+  <nav class="nav-links" id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <p class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> Hello, I'm</p>
+      <h1>Jyoti <span class="grad">Sharma</span></h1>
+      <h2 class="role">UI/UX Designer &amp; Creative Thinker</h2>
+      <p class="lead">Bachelor's student passionate about crafting user-friendly digital experiences, exploring new ideas, and continuously learning new skills.</p>
+      <div class="cta">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact" class="btn btn-ghost">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+      </div>
+      <ul class="hero-meta">
+        <li><i class="fa-solid fa-location-dot"></i> Tulsipur-7, Dang, Nepal</li>
+        <li><i class="fa-solid fa-phone"></i> 9848124565</li>
+      </ul>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="photo-wrap" id="photoWrap">
+        <div class="ring"></div>
+        <div class="ring ring-2"></div>
+        <div class="particles" id="particles" aria-hidden="true"></div>
+        <img src="public/photo.png" alt="Portrait of Jyoti Sharma" class="photo">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">01</span><h2>About Me</h2></header>
+    <div class="about-grid">
+      <div class="card reveal" data-tilt>
+        <h3><i class="fa-solid fa-user"></i> Background</h3>
+        <p>I am Jyoti Sharma, a bachelor's student passionate about UI/UX design and creativity. I enjoy creating user-friendly digital experiences, exploring new ideas, and continuously learning new skills.</p>
+        <p>Based in Tulsipur-7, Dang, Nepal, I turn curiosity into clean, thoughtful interfaces.</p>
+      </div>
+      <div class="card reveal" data-tilt>
+        <h3><i class="fa-solid fa-heart"></i> Hobbies &amp; Interests</h3>
+        <ul class="chips">
+          <li><i class="fa-solid fa-plane"></i> Travelling</li>
+          <li><i class="fa-solid fa-map-location-dot"></i> Exploring new places</li>
+          <li><i class="fa-solid fa-laptop-code"></i> Learning new technologies</li>
+          <li><i class="fa-solid fa-palette"></i> Creative Designing</li>
+        </ul>
+      </div>
+      <div class="card reveal" data-tilt>
+        <h3><i class="fa-solid fa-language"></i> Languages</h3>
+        <ul class="lang-list">
+          <li><span>Nepali</span><strong>Native</strong></li>
+          <li><span>English</span><strong>Working Knowledge</strong></li>
+        </ul>
+      </div>
+      <div class="card reveal" data-tilt>
+        <h3><i class="fa-solid fa-star"></i> Highlights</h3>
+        <div class="stats">
+          <div><strong data-count="3.8" data-decimals="1">0</strong><span>SEE GPA</span></div>
+          <div><strong data-count="4">0</strong><span>Core skills</span></div>
+          <div><strong data-count="2">0</strong><span>Languages</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="skills">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">02</span><h2>Skills</h2></header>
+    <div class="skills-grid">
+      <article class="card skill reveal" data-tilt data-level="85" tabindex="0">
+        <div class="icon"><i class="fa-solid fa-pen-ruler"></i></div>
+        <h3>UI/UX Designing</h3>
+        <p>Intuitive, user-centred interfaces.</p>
+        <div class="bar"><div class="fill"></div></div>
+        <span class="pct">0%</span>
+      </article>
+      <article class="card skill reveal" data-tilt data-level="80" tabindex="0">
+        <div class="icon"><i class="fa-solid fa-table-cells-large"></i></div>
+        <h3>Wireframing</h3>
+        <p>Structuring layouts and user flows.</p>
+        <div class="bar"><div class="fill"></div></div>
+        <span class="pct">0%</span>
+      </article>
+      <article class="card skill reveal" data-tilt data-level="75" tabindex="0">
+        <div class="icon"><i class="fa-solid fa-hand-pointer"></i></div>
+        <h3>Prototyping</h3>
+        <p>Clickable flows to test ideas fast.</p>
+        <div class="bar"><div class="fill"></div></div>
+        <span class="pct">0%</span>
+      </article>
+      <article class="card skill reveal" data-tilt data-level="90" tabindex="0">
+        <div class="icon"><i class="fa-solid fa-palette"></i></div>
+        <h3>Creative Design</h3>
+        <p>Colour, type and visual storytelling.</p>
+        <div class="bar"><div class="fill"></div></div>
+        <span class="pct">0%</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">03</span><h2>Experience</h2></header>
+    <ol class="timeline">
+      <li class="t-item reveal">
+        <button class="t-head" aria-expanded="false">
+          <span class="dot"></span>
+          <span class="t-title"><strong>Bachelor's Student</strong><small>Present</small></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body"><p>Pursuing a bachelor's degree while building a strong foundation in design thinking, creativity and modern technology.</p></div>
+      </li>
+      <li class="t-item reveal">
+        <button class="t-head" aria-expanded="false">
+          <span class="dot"></span>
+          <span class="t-title"><strong>Self-Directed UI/UX Designer</strong><small>Ongoing</small></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body"><p>Practising wireframing, prototyping and creative design through personal concept projects and continuous learning.</p></div>
+      </li>
+      <li class="t-item reveal">
+        <button class="t-head" aria-expanded="false">
+          <span class="dot"></span>
+          <span class="t-title"><strong>Technology Explorer</strong><small>Ongoing</small></span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="t-body"><p>Regularly learning new tools and technologies to improve how digital experiences are designed and built.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section alt" id="education">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">04</span><h2>Education</h2></header>
+    <div class="edu-grid">
+      <article class="card edu reveal" data-tilt>
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h3>SEE</h3>
+        <p class="status done">Completed</p>
+        <p class="gpa">GPA 3.80</p>
+      </article>
+      <article class="card edu reveal" data-tilt>
+        <i class="fa-solid fa-book-open-reader"></i>
+        <h3>+2</h3>
+        <p class="status done">Completed</p>
+        <p class="gpa">GPA 2.80</p>
+      </article>
+      <article class="card edu reveal" data-tilt>
+        <i class="fa-solid fa-building-columns"></i>
+        <h3>Bachelor's Degree</h3>
+        <p class="status going">Currently Pursuing</p>
+        <p class="gpa">In progress</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">05</span><h2>Projects</h2></header>
+    <div class="proj-grid">
+      <article class="card proj reveal" data-tilt>
+        <div class="proj-top"><i class="fa-solid fa-globe"></i></div>
+        <h3>Personal Portfolio</h3>
+        <p>A responsive portfolio with scroll reveals, 3D tilt cards and a flip-card contact section.</p>
+        <ul class="stack"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+        <div class="links">
+          <a href="https://github.com/sarmajs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#home"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+      <article class="card proj reveal" data-tilt>
+        <div class="proj-top"><i class="fa-solid fa-mobile-screen"></i></div>
+        <h3>Travel Companion App Concept</h3>
+        <p>A mobile UI concept that helps travellers discover and save new places to explore.</p>
+        <ul class="stack"><li>Wireframing</li><li>Prototyping</li><li>UI Design</li></ul>
+        <div class="links">
+          <a href="https://github.com/sarmajs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#contact"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+      <article class="card proj reveal" data-tilt>
+        <div class="proj-top"><i class="fa-solid fa-swatchbook"></i></div>
+        <h3>Creative Design System</h3>
+        <p>A small design system of colours, type scales and reusable components for consistent interfaces.</p>
+        <ul class="stack"><li>Design Tokens</li><li>Components</li><li>CSS</li></ul>
+        <div class="links">
+          <a href="https://github.com/sarmajs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+          <a href="#skills"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="achievements">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">06</span><h2>Achievements</h2></header>
+    <div class="ach-grid">
+      <article class="card ach reveal" data-tilt><i class="fa-solid fa-trophy"></i><h3>SEE GPA 3.80</h3><p>Completed the Secondary Education Examination with a strong 3.80 GPA.</p></article>
+      <article class="card ach reveal" data-tilt><i class="fa-solid fa-flag-checkered"></i><h3>+2 Completed</h3><p>Successfully completed higher secondary education.</p></article>
+      <article class="card ach reveal" data-tilt><i class="fa-solid fa-certificate"></i><h3>Design Learner</h3><p>Building UI/UX skills in wireframing, prototyping and creative design.</p></article>
+      <article class="card ach reveal" data-tilt><i class="fa-solid fa-medal"></i><h3>Bilingual</h3><p>Native in Nepali with working knowledge of English.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <header class="section-head reveal"><span class="tag">07</span><h2>Contact</h2></header>
+    <div class="flip reveal" id="flip">
+      <div class="flip-inner">
+        <div class="face front" id="front">
+          <i class="fa-solid fa-comments big"></i>
+          <h3>Do you have any query?</h3>
+          <p>Choose an option and I'll show you how to reach me.</p>
+          <div class="yn">
+            <button class="btn btn-primary pulse" data-flip>YES</button>
+            <button class="btn btn-ghost pulse" data-flip>NO</button>
+          </div>
+        </div>
+        <div class="face back" id="back" inert>
+          <h3>Let's Connect</h3>
+          <ul class="contact-list">
+            <li><a href="tel:+9779848124565"><i class="fa-solid fa-phone"></i><span><small>Phone</small>9848124565</span></a></li>
+            <li><a href="mailto:jyoti.sharma@example.com"><i class="fa-solid fa-envelope"></i><span><small>Email</small>jyoti.sharma@example.com</span></a></li>
+            <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Tulsipur+Dang+Nepal" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot"></i><span><small>Address</small>Tulsipur-7, Dang, Nepal</span></a></li>
+            <li><a href="https://github.com/sarmajs" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span><small>GitHub</small>github.com/sarmajs</span></a></li>
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i><span><small>Instagram</small>instagram.com</span></a></li>
+            <li><a href="https://www.facebook.com/jyoti.sharma.534537" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i><span><small>Facebook</small>jyoti.sharma.534537</span></a></li>
+          </ul>
+          <button class="btn btn-ghost" id="flipBack"><i class="fa-solid fa-rotate-left"></i> Flip Back</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Jyoti Sharma. All rights reserved.</p>
+  <a href="#home" class="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
